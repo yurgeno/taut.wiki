@@ -1,0 +1,1 @@
+TAUT · Apache-2.0 · [repository](https://github.com/yurgeno/taut) · canonical reference lives in [`docs/`](https://github.com/yurgeno/taut/tree/master/docs) — this wiki is orientation, FAQ and roadmap.
