@@ -4,7 +4,7 @@ Compile, actualize and guard **agent workspaces**: versioned sources (skills,
 subagents, laws, runbooks, per-repo knowledge, MCP pins, model profiles) become
 a ready-to-work folder for your agent harness — hash-locked, runtime-guarded,
 deliberately updatable. Zero runtime dependencies; TypeScript executed natively
-by Node ≥ 24.
+by Node ≥ 24; Linux and macOS only (tested on both).
 
 > **Where truth lives:** the canonical reference is versioned **with the code**
 > in [`docs/`](https://github.com/yurgeno/taut/tree/master/docs) — it changes in

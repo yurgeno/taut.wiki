@@ -53,8 +53,8 @@ The panel is loopback-only and mutating actions are token-guarded — use the
 URL it printed at start (it carries the token), not a hand-typed one.
 
 ### Which platforms are supported?
-Developed and exercised on macOS and Linux. Windows is untested territory
-(the memory symlink is the likely rough edge) — reports and PRs welcome.
+**Linux and macOS only** — the framework is developed and tested on these two
+platforms. Windows is not supported.
 
 ### Is my pack content sent anywhere?
 No. The engine is fully local: it reads your pack, writes your workspace, and

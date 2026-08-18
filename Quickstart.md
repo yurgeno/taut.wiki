@@ -1,7 +1,7 @@
 # Quickstart — five minutes with the bundled example pack
 
 Requires **Node ≥ 24** (the compiler runs TypeScript natively — no build step)
-and git.
+and git, on **Linux or macOS** — the only supported and tested platforms.
 
 ```bash
 git clone https://github.com/yurgeno/taut.git
