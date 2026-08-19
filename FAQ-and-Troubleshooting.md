@@ -52,6 +52,16 @@ Yes — it is a build artifact. Ticket memory and telemetry live in the sibling
 The panel is loopback-only and mutating actions are token-guarded — use the
 URL it printed at start (it carries the token), not a hand-typed one.
 
+### Sessions talk to me in the wrong language
+The session language is deployment policy, not a harness setting:
+`defaults.languages.chat` in the deployment descriptor. A fixed code means the
+session always uses it; `"auto"` means the session mirrors the language you
+write in chat (pasted tickets/logs/code never switch it); an
+`{options, default}` choice is asked once at setup and changed later with
+`node ui apply --chat-language <code>`. With a fixed value or `auto` there is
+nothing to override in the workspace — change the pack. Reference:
+[PACK.md §6](https://github.com/yurgeno/taut/blob/master/docs/PACK.md).
+
 ### Which platforms are supported?
 **Linux and macOS only** — the framework is developed and tested on these two
 platforms. Windows is not supported.

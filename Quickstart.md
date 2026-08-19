@@ -23,7 +23,8 @@ mkdir -p ~/react-land && git init -q ~/react-land/react-app
 
 Setup asks, in order: data pack → deployment → workspace folder → member repos
 → harness(es) → Atlas (say `disable` unless you know what it is) → mode →
-skills → MCP servers — then compiles.
+session language (only when the deployment declares a choice) → skills → MCP
+servers — then compiles.
 
 Open the compiled workspace with your harness and work. From the workspace
 folder:

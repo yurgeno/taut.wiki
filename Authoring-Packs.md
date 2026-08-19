@@ -39,6 +39,23 @@ Full list: [PACK.md §10](https://github.com/yurgeno/taut/blob/master/docs/PACK.
 What it cannot catch: whether your instructions are *good*. That is what
 review is for.
 
+## Session language is deployment policy
+
+`deployment.json` → `defaults.languages` declares the language policy
+(`documents`, `chat`, `tracker`). The `chat` key drives the SESSION
+communication language and takes three shapes:
+
+- a **fixed code** (`"en"`) — setup asks nothing, the session always uses it;
+- the sentinel **`"auto"`** — the session mirrors whatever language the
+  developer writes in chat (pasted tickets/logs/code never switch it);
+- an **`{"options": [...], "default": "..."}` choice** — becomes ONE extra
+  setup question, changeable later with `taut apply --chat-language <code>`.
+
+In every shape the compiled instructions state the resolved policy in a
+`## Languages` block, and a deployment that declares no choice is never asked —
+the question set lives in the pack, not in the engine. Reference:
+[PACK.md §6](https://github.com/yurgeno/taut/blob/master/docs/PACK.md).
+
 ## Habits that keep a pack healthy
 
 - **One job per skill**; compose small skills into flows.

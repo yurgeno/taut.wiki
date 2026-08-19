@@ -13,7 +13,7 @@ opens the panel.
 | `taut.mjs verify` | hash every installed artifact against `taut.lock` |
 | `taut.mjs update` | re-pin to current engine + pack and recompile (`--data-only` = pack only) |
 | `taut.mjs repair` | restore the recorded state — heal drifted artifacts |
-| `taut.mjs apply` | batched toggles: `--enable/--disable-skill · -mcp · -harness`, `--connect/--disconnect-repo`, `--mode strict\|normal` |
+| `taut.mjs apply` | batched toggles: `--enable/--disable-skill · -mcp · -harness`, `--connect/--disconnect-repo`, `--mode strict\|normal`, `--chat-language <code>` (only when the deployment declares a session-language choice) |
 | `taut.mjs repo-scaffold` | scaffold missing per-repo knowledge files |
 | `taut.mjs panel [--port N]` | the acting panel (loopback-only; mutating actions token-guarded) |
 
@@ -30,7 +30,9 @@ node taut.mjs setup --answers answers.json --yes --data <pack>
 `answers.json` keys: `deployment` (project name, or `"none"`), `workspace`,
 `repos` (path list or `"scan"`), `harnesses` (any subset of the supported
 set), `atlas` (the Atlas engine folder — the value IS the location; omit or
-`false` to disable), `skills` / `mcp` (lists or `"all"`).
+`false` to disable), `mode` (`normal`/`strict`), `chatLanguage` (a language
+code — valid ONLY when the deployment declares a session-language choice),
+`skills` / `mcp` (lists or `"all"`).
 
 ## How the pack is found
 
