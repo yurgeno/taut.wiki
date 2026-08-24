@@ -2,7 +2,7 @@
 
 The complete walkthrough is
 [docs/TUTORIAL.md](https://github.com/yurgeno/taut/blob/master/docs/TUTORIAL.md)
-(builds the `react-demo` pack file by file); the reference for every field is
+(builds a complete pack file by file); the reference for every field is
 [docs/PACK.md](https://github.com/yurgeno/taut/blob/master/docs/PACK.md).
 This page is the map.
 

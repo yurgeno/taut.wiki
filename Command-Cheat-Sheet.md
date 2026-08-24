@@ -43,8 +43,9 @@ Resolution order, first hit wins:
 3. `TAUT_DATA` environment variable
 4. `<workspace-parent>/taut-data` — the **sibling convention**: one pack
    serves every workspace of a landscape
-5. `~/taut-data` (global fallback)
-6. the bundled example pack (`taut-data/` in the engine checkout)
+5. `~/taut-data` (global fallback — where the setup error suggests cloning
+   [taut-data-community](https://github.com/yurgeno/taut-data-community))
+6. the engine checkout itself (pre-split single-repo layout)
 
 The chosen pack is recorded in `.taut/local.json` and **pinned** in
 `taut.lock` next to the engine pin — `status` and `update` judge both axes.

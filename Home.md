@@ -28,6 +28,7 @@ invocation by the gate.
 | You want to… | Go to |
 |---|---|
 | Try TAUT in five minutes | [[Quickstart]] |
+| Get a ready-made pack for any project | [taut-data-community](https://github.com/yurgeno/taut-data-community) — the public starter pack |
 | Understand the moving parts | [[Core Concepts]] |
 | Look up a command | [[Command Cheat Sheet]] |
 | Write your own pack | [[Authoring Packs]] → then [docs/TUTORIAL.md](https://github.com/yurgeno/taut/blob/master/docs/TUTORIAL.md) |
@@ -42,5 +43,6 @@ invocation by the gate.
 - [HANDBOOK](https://github.com/yurgeno/taut/blob/master/docs/HANDBOOK.md) — using compiled workspaces
 - [PACK.md](https://github.com/yurgeno/taut/blob/master/docs/PACK.md) — the pack-authoring reference
 - [TUTORIAL](https://github.com/yurgeno/taut/blob/master/docs/TUTORIAL.md) — a complete pack, file by file
+- [taut-data-community](https://github.com/yurgeno/taut-data-community) — the public starter data pack (generic dev flow + workspace-init/-check)
 - [CONTRIBUTING](https://github.com/yurgeno/taut/blob/master/CONTRIBUTING.md) · [SECURITY](https://github.com/yurgeno/taut/blob/master/SECURITY.md)
 - `node taut.mjs --help` — the full command reference

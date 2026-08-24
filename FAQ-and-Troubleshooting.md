@@ -31,8 +31,10 @@ update.
 
 ### Where does TAUT look for my pack?
 `--data` → the workspace's `.taut/local.json` binding → `TAUT_DATA` env →
-`<workspace-parent>/taut-data` (the sibling convention) → `~/taut-data` →
-the bundled example. The choice is recorded and pinned; see
+`<workspace-parent>/taut-data` (the sibling convention) → `~/taut-data`.
+Nothing found → setup fails with the fix: clone
+[taut-data-community](https://github.com/yurgeno/taut-data-community) to
+`~/taut-data`. The choice is recorded and pinned; see
 [[Command Cheat Sheet]].
 
 ### MCP servers can't see my tokens
