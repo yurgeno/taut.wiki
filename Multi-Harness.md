@@ -6,16 +6,18 @@ each through its harness's native mechanisms.
 
 ## What renders where (today's adapters)
 
-| | claude-code | codex |
-|---|---|---|
-| Always-on instructions | `CLAUDE.md` | `AGENTS.md` |
-| Skills | `.claude/skills/<name>/SKILL.md` | `.agents/skills/<name>/SKILL.md` |
-| Agents | `.claude/agents/<role>.md` | via its config surface |
-| Config (model, permissions, hooks) | `.claude/settings.json` | `.codex/config.toml` |
-| MCP servers | `.mcp.json` | `.codex/config.toml` |
-| Gate wiring | PreToolUse hooks + prompt sweep + session banner | PreToolUse + prompt sweep + session banner |
+| | claude-code | codex | opencode |
+|---|---|---|---|
+| Always-on instructions | `CLAUDE.md` | `AGENTS.md` | `AGENTS.md` (shared, rendered once for the pair) |
+| Skills | `.claude/skills/<name>/SKILL.md` | `.agents/skills/<name>/SKILL.md` | `.agents/skills/` — **shared with codex** (reads the Agent Skills standard natively; one copy, one lock row) |
+| Agents | `.claude/agents/<role>.md` | via its config surface | `.opencode/agents/<role>.md` |
+| Config (model, permissions, hooks) | `.claude/settings.json` | `.codex/config.toml` | `opencode.json` (+ native strict skill allowlist) |
+| MCP servers | `.mcp.json` | `.codex/config.toml` | `opencode.json` |
+| Gate wiring | PreToolUse hooks + prompt sweep + session banner | PreToolUse + prompt sweep + session banner | `tool.execute.before` plugin (deny = thrown error); no prompt sweep — first tool call catches drift; best-effort banner |
 
-The per-harness trees are **disjoint by construction** — enabling both never
+The per-harness trees are **disjoint by construction** (the shared
+`.agents/skills` tree is a deliberate exception: codex and opencode both read
+the same Agent Skills standard, so it installs once) — enabling several never
 collides. Toggle harnesses from the panel or `taut.mjs apply
 --enable-harness/--disable-harness` without a re-setup; secrets, selections
 and memory survive every switch.
@@ -25,7 +27,7 @@ and memory survive every switch.
 The pack's model ladder pins model + reasoning effort per role, **per
 harness**, enforced through each harness's own config surface
 (`settings.json` model/effort — workspace settings beat user defaults;
-`config.toml` model keys). The gate advises when a live session deviates from
+`config.toml` model keys; `opencode.json` `model`). The gate advises when a live session deviates from
 the pin.
 
 ## The design rules

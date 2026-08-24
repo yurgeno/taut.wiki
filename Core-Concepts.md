@@ -6,8 +6,8 @@ matches how the pieces meet you in practice.
 ### Harness
 The agent runtime you sit in — it runs the loop, owns permissions, config and
 hooks. TAUT is **harness-agnostic**: sources are authored once, harness-neutral,
-and compiled per harness through **adapters** (currently `claude-code` and
-`codex`; the set is designed to grow). See [[Multi-Harness]].
+and compiled per harness through **adapters** (currently `claude-code`,
+`codex` and `opencode`; the set is designed to grow). See [[Multi-Harness]].
 
 ### Engine
 This repository: the compiler, the lock, the gate, the panel. It ships **no
